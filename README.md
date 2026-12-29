@@ -24,7 +24,7 @@
 Удаление книг из каталога
 
 
-
+https://www.figma.com/design/u3z7wubhkhdkg7RLBlj7eh/Untitled?node-id=0-1&t=i87wWjwf95OnBgZa-1 прототип в Figma.
 
 
 
